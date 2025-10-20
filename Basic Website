@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio | Naga Pavithra Veeranki</title>
+  <title>Portfolio | Name</title>
   <style>
     body {
       margin: 0;
@@ -131,7 +131,7 @@
 <body>
 
 <header>
-  <h1>Naga Pavithra Veeranki Portfolio</h1>
+  <h1>Nmae Portfolio</h1>
 </header>
 
 <nav>
@@ -143,10 +143,10 @@
 
 <!-- About Section -->
 <div id="about" class="section active intro">
-  <img src="C:\Users\Rajitha\Downloads\WhatsApp Image 2025-10-20 at 12.25.06 PM.jpeg" alt="Profile Picture">
+  <img src=".jpeg" alt="Profile Picture">
   <h2>About Me</h2>
-  <p>I am a recent B.Tech graduate from <em>Kakinada Institute Of Engineering And Technology For Women</em>, Kakinada.</p>
-  <p>To work in a growth-oriented organization where I can leverage my knowledge of <strong>HTML</strong>, <strong>CSS</strong>, <Strong> Bootstrap</Strong> and <strong>Pythonn</strong> to deliver high-quality solutions and continuously improve my skills.</p>
+  <p>contant <em>contant</em>, contant.</p>
+  <p>contant<strong>HTML</strong>, <strong>CSS</strong>, <Strong> Bootstrap</Strong> and <strong>Pythonn</strong> contant</p>
 </div>
 
 <!-- Skills Section -->
@@ -197,7 +197,7 @@
   </form>
 </div>
 
-<footer>© 2025 Naga Pavithra Veeranki</footer>
+<footer>© contant</footer>
 
 <script>
 function showSection(id){
