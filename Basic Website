@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Naga Pavithra Veeranki</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #35b1a7;
+      color: #090909;
+    }
+
+    header {
+      background: linear-gradient(90deg, #35b1a7, #35b1a7);
+      color: rgb(249, 244, 244);
+      text-align: center;
+      padding: 1.5rem 0;
+    }
+
+    nav {
+      background: #35b1a7;
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      padding: 0.8rem;
+    }
+
+    nav button {
+      background: rgb(249, 245, 245);
+      color: #d24bab;
+      border: none;
+      padding: 0.6rem 1.2rem;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    nav button:hover {
+      background: #90e0ef;
+    }
+
+    .section {
+      display: none;
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background: #ecedf0;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .active {
+      display: block;
+    }
+
+    h2 {
+      color: #35b1a7;
+      border-bottom: 2px solid #caf0f8;
+      display: inline-block;
+      padding-bottom: 0.2rem;
+    }
+
+    .intro img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #e8e9ed;
+      display: block;
+      margin: 1rem auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+    }
+
+    th, td {
+      border: 1px solid #f6f0f0;
+      padding: 1rem;
+      text-align: left;
+    }
+
+    th {
+      background: #35b1a7;
+      color: white;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+
+    input, textarea {
+      padding: 0.7rem;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      width: 100%;
+    }
+
+    button[type="submit"] {
+      background: #35b1a7;
+      color: white;
+      padding: 0.7rem 1rem;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      width: 120px;
+      font-weight: bold;
+    }
+
+    button[type="submit"]:hover {
+      background: #35b1a7;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #35b1a7;
+      color: white;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Naga Pavithra Veeranki Portfolio</h1>
+</header>
+
+<nav>
+  <button onclick="showSection('about')">About</button>
+  <button onclick="showSection('skills')">Skills</button>
+  <button onclick="showSection('projects')">Projects</button>
+  <button onclick="showSection('contact')">Contact</button>
+</nav>
+
+<!-- About Section -->
+<div id="about" class="section active intro">
+  <img src="C:\Users\Rajitha\Downloads\WhatsApp Image 2025-10-20 at 12.25.06 PM.jpeg" alt="Profile Picture">
+  <h2>About Me</h2>
+  <p>I am a recent B.Tech graduate from <em>Kakinada Institute Of Engineering And Technology For Women</em>, Kakinada.</p>
+  <p>To work in a growth-oriented organization where I can leverage my knowledge of <strong>HTML</strong>, <strong>CSS</strong>, <Strong> Bootstrap</Strong> and <strong>Pythonn</strong> to deliver high-quality solutions and continuously improve my skills.</p>
+</div>
+
+<!-- Skills Section -->
+<div id="skills" class="section">
+  <h2>Skills</h2>
+  <ol>
+    <li>Python</li>
+    <li>Bootstrap</li>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>Machine Learning</li>
+  </ol>
+</div>
+
+<!-- Projects Section -->
+<div id="projects" class="section">
+  <h2>Projects</h2>
+  <table>
+    <tr>
+      <th>Project Name</th>
+      <th>Description</th>
+    </tr>
+    <tr>
+      <td>Language Translation</td>
+      <td>Python, googletrans. Detects and translates languages automatically.</td>
+    </tr>
+    <tr>
+      <td>Restaurant Billing System</td>
+      <td>Python, Tkinter. Generates bills and calculates totals efficiently.</td>
+    </tr>
+  </table>
+</div>
+
+<!-- Contact Section -->
+<div id="contact" class="section">
+  <h2>Contact Me</h2>
+  <form onsubmit="event.preventDefault(); alert('Form Submitted!');">
+    <label>Name:</label>
+    <input type="text" required>
+
+    <label>Email:</label>
+    <input type="email" required>
+
+    <label>Message:</label>
+    <textarea rows="4" required></textarea>
+
+    <button type="submit">Submit</button>
+  </form>
+</div>
+
+<footer>© 2025 Naga Pavithra Veeranki</footer>
+
+<script>
+function showSection(id){
+  const sections = document.querySelectorAll('.section');
+  sections.forEach(sec => sec.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+</script>
+
+</body>
+</html>
